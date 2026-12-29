@@ -1,0 +1,12 @@
+{
+  "name": "detective-game",
+  "description": "Detective cases you play in Claude",
+  "owner": { "name": "PrathamNawal" },
+  "plugins": [
+    {
+      "name": "detective",
+      "source": "./detective-game/plugins/detective",
+      "description": "Investigate a case, make your accusation and get a score"
+    }
+  ]
+}
