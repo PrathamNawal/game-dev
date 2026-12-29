@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "detective": {
+      "type": "http",
+      "url": "https://detective-server.YOUR-SUBDOMAIN.workers.dev/mcp"
+    }
+  }
+}
